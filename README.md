@@ -1,8 +1,5 @@
 <h1 align="center">MOM’s Care – Wearable IoT Maternal Health Monitoring System</h1>
 
-<p align="center">
-  <b>Note:</b> Code will be available soon...
-</p>
 
 <hr>
 
