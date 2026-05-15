@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.example.myappMOM.app-mergeDebugResources-4:/layout/fragment_dashboard.xml",
+        "source": "com.example.myappMOM.app-main-7:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-mergeDebugResources-4:/layout/fragment_calendar.xml",
+        "source": "com.example.myappMOM.app-main-7:/layout/fragment_calendar.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-mergeDebugResources-4:/layout/fragment_reports.xml",
+        "source": "com.example.myappMOM.app-main-7:/layout/fragment_reports.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-mergeDebugResources-4:/layout/activity_login.xml",
+        "source": "com.example.myappMOM.app-main-7:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-mergeDebugResources-4:/layout/item_health_log.xml",
+        "source": "com.example.myappMOM.app-main-7:/layout/item_health_log.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-mergeDebugResources-4:/layout/activity_splash.xml",
+        "source": "com.example.myappMOM.app-main-7:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-mergeDebugResources-4:/layout/fragment_settings.xml",
+        "source": "com.example.myappMOM.app-main-7:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-mergeDebugResources-4:/layout/activity_main.xml",
+        "source": "com.example.myappMOM.app-main-7:/layout/activity_main.xml"
+    }
+]

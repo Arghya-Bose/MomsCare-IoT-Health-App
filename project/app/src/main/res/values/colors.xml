@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme Colors -->
+    <color name="background_dark">#1A1A1A</color>
+    <color name="surface_dark">#2D2D2D</color>
+    <color name="surface_darkl">#A4A4A4</color>
+
+    <!-- Primary Colors -->
+    <color name="primary_color">#FF6B6B</color>
+    <color name="primary_variant">#FF5252</color>
+    <color name="whitebg">#FFFFFF</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_color">#4ECDC4</color>
+    <color name="success_color">#4CAF50</color>
+    <color name="warning_color">#FF9800</color>
+    <color name="error_color">#F44336</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_disabled">#757575</color>
+    
+    <!-- Bottom Navigation Colors -->
+    <color name="bottom_nav_selected">#FF6B6B</color>
+    <color name="bottom_nav_unselected">#757575</color>
+    
+    <!-- Chart Colors -->
+    <color name="chart_red">#FF6B6B</color>
+    <color name="chart_blue">#4ECDC4</color>
+    <color name="chart_green">#4CAF50</color>
+    <color name="chart_orange">#FF9800</color>
+    <color name="chart_purple">#9C27B0</color>
+    
+    <!-- Standard Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

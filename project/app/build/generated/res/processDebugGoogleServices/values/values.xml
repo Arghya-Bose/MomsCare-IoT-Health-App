@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">1043801785810</string>
+    <string name="google_api_key" translatable="false">AIzaSyCoh8gEPtW3HAOCWKHYKK7wUlabQAMN8s4</string>
+    <string name="google_app_id" translatable="false">1:1043801785810:android:d072b5f40bceb9a163b40b</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCoh8gEPtW3HAOCWKHYKK7wUlabQAMN8s4</string>
+    <string name="google_storage_bucket" translatable="false">momproj-2ffa5.firebasestorage.app</string>
+    <string name="project_id" translatable="false">momproj-2ffa5</string>
+</resources>

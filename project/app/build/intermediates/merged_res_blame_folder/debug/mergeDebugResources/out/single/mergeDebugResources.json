@@ -1,0 +1,218 @@
+[
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/drawable_ic_calendar.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-mdpi_ic_launcher_care_foreground.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-mdpi/ic_launcher_care_foreground.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/drawable_ic_launcher_care_background.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/drawable/ic_launcher_care_background.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/drawable_logomomscare.png.flat",
+        "source": "com.example.myappMOM.app-main-7:/drawable/logomomscare.png"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/drawable_ic_pregnancy_logo.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/drawable/ic_pregnancy_logo.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-hdpi_ic_launcher_care_foreground.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-hdpi/ic_launcher_care_foreground.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/layout_activity_splash.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xxxhdpi_ic_launcher_care_foreground.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xxxhdpi/ic_launcher_care_foreground.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-mdpi_ic_launcher_care_round.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-mdpi/ic_launcher_care_round.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/layout_activity_main.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/layout_fragment_reports.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/layout/fragment_reports.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/drawable_ic_notification.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/drawable_ic_settings.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xxhdpi_ic_launcher_care_round.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xxhdpi/ic_launcher_care_round.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/color_bottom_nav_color.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/color/bottom_nav_color.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-anydpi-v26_ic_launcher_care.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-anydpi-v26/ic_launcher_care.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xxxhdpi_ic_launcher_care_round.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xxxhdpi/ic_launcher_care_round.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-mdpi_ic_launcher_care.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-mdpi/ic_launcher_care.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/layout_item_health_log.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/layout/item_health_log.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/layout_fragment_dashboard.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/menu_bottom_navigation.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/menu/bottom_navigation.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/layout_activity_login.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/drawable_ic_reports.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/drawable/ic_reports.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-hdpi_ic_launcher_care.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-hdpi/ic_launcher_care.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xxxhdpi_ic_launcher_care.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xxxhdpi/ic_launcher_care.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xhdpi_ic_launcher_care_foreground.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xhdpi/ic_launcher_care_foreground.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/layout_fragment_calendar.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/layout/fragment_calendar.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xhdpi_ic_launcher_care_round.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xhdpi/ic_launcher_care_round.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-hdpi_ic_launcher_care_round.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-hdpi/ic_launcher_care_round.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-anydpi-v26_ic_launcher_care_round.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-anydpi-v26/ic_launcher_care_round.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/drawable_ic_dashboard.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/layout_fragment_settings.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xhdpi_ic_launcher_care.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xhdpi/ic_launcher_care.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xxhdpi_ic_launcher_care_foreground.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xxhdpi/ic_launcher_care_foreground.webp"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/drawable_ic_alert.xml.flat",
+        "source": "com.example.myappMOM.app-main-7:/drawable/ic_alert.xml"
+    },
+    {
+        "merged": "com.example.myappMOM.app-debug-5:/mipmap-xxhdpi_ic_launcher_care.webp.flat",
+        "source": "com.example.myappMOM.app-main-7:/mipmap-xxhdpi/ic_launcher_care.webp"
+    }
+]

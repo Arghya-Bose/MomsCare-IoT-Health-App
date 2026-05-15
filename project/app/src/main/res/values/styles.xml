@@ -1,0 +1,55 @@
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.PregnancyMonitor" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/surface_dark</item>
+        <item name="colorPrimaryVariant">@color/bottom_nav_unselected</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_color</item>
+        <item name="colorSecondaryVariant">@color/accent_color</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/background_dark</item>
+        <item name="android:navigationBarColor">@color/surface_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.PregnancyMonitor.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Calendar View Theme -->
+    <style name="CalendarViewTheme" parent="Theme.PregnancyMonitor">
+        <item name="android:datePickerStyle">@style/CalendarDatePicker</item>
+        <item name="android:calendarViewStyle">@style/CalendarViewStyle</item>
+    </style>
+
+    <style name="CalendarDatePicker" parent="android:Widget.Material.DatePicker">
+        <item name="android:headerBackground">@color/primary_color</item>
+        <item name="android:yearListSelectorColor">@color/primary_color</item>
+    </style>
+
+    <style name="CalendarViewStyle" parent="android:Widget.Material.CalendarView">
+        <item name="android:selectedWeekBackgroundColor">@color/primary_color</item>
+        <item name="android:focusedMonthDateColor">@color/text_primary</item>
+        <item name="android:unfocusedMonthDateColor">@color/text_secondary</item>
+        <item name="android:weekSeparatorLineColor">@color/text_secondary</item>
+        <item name="android:weekNumberColor">@color/text_secondary</item>
+    </style>
+
+    <!-- Switch Theme -->
+    <style name="SwitchTheme" parent="Theme.PregnancyMonitor">
+        <item name="colorControlActivated">@color/primary_color</item>
+        <item name="colorSwitchThumbNormal">@color/text_secondary</item>
+        <item name="android:colorForeground">@color/text_secondary</item>
+    </style>
+
+    <!-- Bottom Navigation Color State List -->
+    <style name="BottomNavigationTheme" parent="Theme.PregnancyMonitor">
+        <item name="colorPrimary">@color/primary_color</item>
+        <item name="colorOnSurface">@color/text_secondary</item>
+    </style>
+</resources>

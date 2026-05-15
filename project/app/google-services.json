@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1043801785810",
+    "project_id": "momproj-2ffa5",
+    "storage_bucket": "momproj-2ffa5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043801785810:android:d072b5f40bceb9a163b40b",
+        "android_client_info": {
+          "package_name": "com.example.myappMOM"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoh8gEPtW3HAOCWKHYKK7wUlabQAMN8s4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
